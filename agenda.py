@@ -10,7 +10,7 @@ def mostrar_menu():
 def agregar_contacto(agenda):
     nombre = input("Escriba el nombre de la persona: ")
     correo = input("Escriba el correo de la persona: ")
-    telefono = input("Escriba el nuúmero de contacto de la persona: ")
+    telefono = input("Escriba el número de contacto de la persona: ")
 
     agenda[nombre.lower()] = {"correo": correo, "telefono": telefono}
     print(f"Se ha agregado el contacto {nombre.capitalize()} exitosamente")
@@ -25,7 +25,7 @@ def elimimar_contacto(agenda):
         del agenda[nombre]
         print(f"Se ha eliminado exitosamente el contacto de {nombre.capitalize()}")
     else:
-        print(f"No se ha encontrado el conacto de {nombre.capitalize()}")
+        print(f"No se ha encontrado el contacto de {nombre.capitalize()}")
 
 
 def buscar_contacto(agenda):
@@ -55,7 +55,7 @@ def eleccion_opciones():
     agenda = {}
     mostrar_menu()
     while True:
-        opcion = input("Por favor escoja una opcion: ")
+        opcion = input("Por favor escoja una opción: ")
         if opcion == "1":
             agregar_contacto(agenda)
         elif opcion == "2":
